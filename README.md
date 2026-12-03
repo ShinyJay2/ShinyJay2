@@ -8,6 +8,6 @@ I'm an AI engineer at NKIA. I studied artificial intelligence at Korea Universit
 
 <!-- BLOG-POST-LIST:START -->
 - [Day 2: REST APIs, JSON, Path Variables, Query Parameters, Cookies, Sessions, JWT](https://shinyjay2.github.io/blog/dev-day-02-rest-json-sessions-jwt/)
-- [Linear Attention: Turning O(L²) into O(L)](https://shinyjay2.github.io/blog/linear-attention/)
+- [Linear Attention: Turning O&lpar;L²&rpar; into O&lpar;L&rpar;](https://shinyjay2.github.io/blog/linear-attention/)
 - [vLLM Offloading: Model Weights vs. KV Cache](https://shinyjay2.github.io/blog/vllm-cpu-kv-offloading/)
 <!-- BLOG-POST-LIST:END -->
