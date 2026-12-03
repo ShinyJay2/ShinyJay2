@@ -1,0 +1,22 @@
+name: Refresh latest blog posts
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/latest-posts.yml'
+permissions:
+  contents: write
+concurrency:
+  group: profile-blog-posts
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b
+        with:
+          feed_list: 'https://shinyjay2.github.io/feed.xml'
+          max_post_count: '3'
